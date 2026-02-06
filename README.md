@@ -1,4 +1,4 @@
-# VLM Searcher: See, Search, Reason
+# VLM Searcher
 
 VLM-Searcher is an end-to-end computer vision pipeline designed to perform semantic searches within video files. The project leverages CLIP-based embeddings to index video frames into a vector database (Pinecone) and utilizes Vision Language Models (Gemini 2.5 Flash Lite) to provide logical reasoning and validation for search results. Unlike traditional keyword-based searches, this system understands the visual context of the video, allowing users to find specific events or objects using natural language queries.
 
