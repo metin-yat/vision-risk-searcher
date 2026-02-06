@@ -1,0 +1,5 @@
+opencv-python         
+sentence-transformers 
+pinecone    
+pillow                
+python-dotenv

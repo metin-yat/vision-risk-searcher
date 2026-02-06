@@ -1,0 +1,7 @@
+streamlit
+pinecone-client
+pinecone
+sentence-transformers
+google-genai
+pillow
+python-dotenv
